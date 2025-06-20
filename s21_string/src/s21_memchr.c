@@ -9,6 +9,7 @@ void *s21_memchr(const void *str, int __c, s21_size_t __n) {
       return (void*) (p + i);
     }
   }   
+  
       
       return s21_NULL;
    
