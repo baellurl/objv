@@ -9,6 +9,7 @@ void print_even_odd(int n)
 		return;
 	}
 
+
 	if ((n % 2) == 0)
 	{
 		printf("Четное число = %d\n", n);
